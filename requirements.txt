@@ -1,4 +1,4 @@
-akshare>=1.17
+akshare>=1.17,<1.21
 pandas>=1.5
 numpy>=1.23
 PyYAML>=6.0
